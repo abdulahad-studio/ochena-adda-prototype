@@ -19,7 +19,7 @@ A prototype anonymous random-stranger text chat for Bangladeshi adults, designed
 
 ## Status
 
-Prototype stage completed. The idea launched publicly as **Strangerly BD** with real matching at https://strangerly-bd.onrender.com — see the `strangerly` repository for the live code and `strangerly-demo` for the shareable demo. Not a public launch yet — real deployment needs a production backend, moderation and abuse handling. A shareable front-end demo lives in the companion repository `ochena-adda`.
+Prototype stage completed. The idea launched publicly as **Strangerly BD** with real matching at https://strangerly-bd.onrender.com — see the `strangerly` repository for the live code and `strangerly-demo` for the shareable demo. 
 
 ## Tech
 
