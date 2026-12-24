@@ -1,4 +1,7 @@
-# অচেনা আড্ডা (Ochena Adda) — Prototype
+# অচেনা আড্ডা (Ochena Adda) — Old Prototype
+
+> **Note:** This was the early prototype. It is now live as **Strangerly BD** — https://strangerly-bd.onrender.com (code: https://github.com/abdulahad-studio/strangerly). This repository is kept only as the original concept record.
+
 
 বাংলাদেশি প্রাপ্তবয়স্কদের (১৮+) জন্য অপরিচিত মানুষের সঙ্গে নিরাপদ, নাম-পরিচয় ছাড়া টেক্সট চ্যাটের প্রোটোটাইপ।
 
@@ -16,7 +19,7 @@ A prototype anonymous random-stranger text chat for Bangladeshi adults, designed
 
 ## Status
 
-Working prototype with matchmaking logic and a labeled demo mode. Not a public launch yet — real deployment needs a production backend, moderation and abuse handling. A shareable front-end demo lives in the companion repository `ochena-adda`.
+Prototype stage completed. The idea launched publicly as **Strangerly BD** with real matching at https://strangerly-bd.onrender.com — see the `strangerly` repository for the live code and `strangerly-demo` for the shareable demo. Not a public launch yet — real deployment needs a production backend, moderation and abuse handling. A shareable front-end demo lives in the companion repository `ochena-adda`.
 
 ## Tech
 
